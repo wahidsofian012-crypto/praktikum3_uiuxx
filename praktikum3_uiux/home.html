@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum 3 - Layout Web</title>
+
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            display: grid;
+            min-height: 100vh;
+            grid-template-rows: 100px minmax(400px, 1fr) 50px;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .header {
+            display: block;
+            width: 100%;
+            height: 100px;
+            border: 0;
+        }
+
+        .container {
+            display: flex;
+            min-height: 0;
+        }
+
+        .menu {
+            flex: 0 0 150px;
+            width: 150px;
+            border: 0;
+        }
+
+        .konten {
+            flex: 1;
+            min-width: 0;
+            border: 0;
+        }
+
+        .footer {
+            display: block;
+            width: 100%;
+            height: 50px;
+            border: 0;
+        }
+
+        @media (max-width: 600px) {
+            .menu {
+                flex-basis: 110px;
+                width: 110px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <iframe src="header.html"
+            class="header"
+            title="Header"></iframe>
+
+    <div class="container">
+        <iframe src="menu.html"
+                class="menu"
+                title="Menu"></iframe>
+
+        <iframe src="praktikum1.html"
+                name="showframe"
+                class="konten"
+                title="Konten utama"></iframe>
+    </div>
+
+    <iframe src="footer.html"
+            class="footer"
+            title="Footer"></iframe>
+
+</body>
+</html>
